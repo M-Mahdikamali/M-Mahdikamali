@@ -41,19 +41,19 @@
 
 | Programming language | Usage percentage |
 |-------------------|---------------|
-| JavaScript | 1.96% |
-| Python | 43.14% |
-| CSS | 1.96% |
-| HTML | 1.96% |
-| Java | 11.76% |
-| Jupyter Notebook | 3.92% |
-| Shell | 9.80% |
-| Batchfile | 3.92% |
-| C++ | 9.80% |
-| Dart | 1.96% |
-| CMake | 1.96% |
-| Swift | 1.96% |
-| Objective-C | 1.96% |
-| C | 1.96% |
-| Kotlin | 1.96% |
+| JavaScript | 2.00% |
+| Python | 42.00% |
+| CSS | 2.00% |
+| HTML | 2.00% |
+| Java | 12.00% |
+| Jupyter Notebook | 4.00% |
+| Shell | 10.00% |
+| Batchfile | 4.00% |
+| C++ | 10.00% |
+| Dart | 2.00% |
+| CMake | 2.00% |
+| Swift | 2.00% |
+| Objective-C | 2.00% |
+| C | 2.00% |
+| Kotlin | 2.00% |
 </div>
